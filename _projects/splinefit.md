@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/15_project/
 title: splinefit
-description:
+description: Smooth line plots
 img: assets/img/banners/splinefit_banner.png
 importance: 15
 category: stata

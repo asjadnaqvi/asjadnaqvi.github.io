@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/6_project2/
 title: circlepack
-description: Also mirrored as polarbar.
+description: Circle packing plots
 img: assets/img/banners/circlepack_banner.png
 importance: 6
 category: stata

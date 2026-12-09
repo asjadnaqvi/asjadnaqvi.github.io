@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/14_project/
 title: spider
-description:
+description: Spider plots
 img: assets/img/banners/spider_banner.png
 importance: 14
 category: stata

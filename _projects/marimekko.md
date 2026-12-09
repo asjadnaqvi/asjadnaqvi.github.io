@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/10_project/
 title: marimekko
-description:
+description: Marimekko graphs
 img: assets/img/banners/marimekko_banner.png
 importance: 10
 category: stata

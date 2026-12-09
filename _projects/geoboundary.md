@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /projects/8_project2/
 title: geoboundary
 description: Data for administrative boundaries.
 img: assets/img/banners/geoboundary_banner.png

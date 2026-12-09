@@ -6,6 +6,7 @@ description: A harmonized sub-national dataset tracking daily COVID-19 cases acr
 nav: false
 display_categories:
 horizontal: false
+related_publications: true
 ---
 
 This page summarizes the **COVID-19 European Regional Tracker** {% cite Naqvi2021 %}, a project developed to collect, clean, harmonize, and map sub-national COVID-19 case data across Europe.

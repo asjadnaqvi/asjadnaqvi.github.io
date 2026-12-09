@@ -486,7 +486,7 @@
             title: 'Bluesky',
             section: 'Socials',
             handler: () => {
-              window.open("https://bsky.app/profile/{{ site.bluesky_url }}", "_blank");
+              window.open({{ site.bluesky_url | jsonify }}, "_blank");
             },
           },
         {%- endif -%}

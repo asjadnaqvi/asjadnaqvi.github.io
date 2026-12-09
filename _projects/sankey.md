@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/12_project/
 title: sankey
-description:
+description: Sankey diagrams
 img: assets/img/banners/sankey_banner.png
 importance: 12
 category: stata

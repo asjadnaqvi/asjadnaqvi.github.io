@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /projects/18_project/
 title: ternary
 description: A package for tri-variate plots
 img: assets/img/banners/ternary_banner.png

@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /projects/3_project/
 title: bimap
 description: Bi-variate maps
 img: assets/img/banners/bimap_banner.png

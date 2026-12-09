@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /projects/7_project/
 title: clipgeo
 description: Line and polygon clipping
 img: assets/img/banners/clipgeo_banner.png

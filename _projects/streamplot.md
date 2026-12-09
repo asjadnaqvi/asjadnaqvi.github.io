@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/16_project/
 title: streamplot
-description:
+description: Stream plots
 img: assets/img/banners/streamplot_banner.png
 importance: 16
 category: stata

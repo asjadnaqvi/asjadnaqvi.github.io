@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /projects/21_project/
 title: trimap
 description: A package for tri-variate maps
 img: assets/img/banners/trimap_banner.png

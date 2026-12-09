@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/22_project/
 title: waffle
-description:
+description: Waffle charts
 img: assets/img/banners/waffle_banner.png
 importance: 22
 category: stata

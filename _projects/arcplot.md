@@ -1,7 +1,8 @@
 ---
 layout: page
+permalink: /projects/2_project/
 title: arcplot
-description:
+description: Arc plots
 img: assets/img/banners/arcplot_banner.png
 importance: 2
 category: stata

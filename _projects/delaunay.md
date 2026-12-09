@@ -1,5 +1,6 @@
 ---
 layout: page
+permalink: /projects/8_project/
 title: delaunay
 description: Delaunay, Voronoi, and Convex hulls
 img: assets/img/banners/delaunay_banner.png

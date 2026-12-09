@@ -6,6 +6,7 @@ description: Evidence on emissions-output decoupling across EU countries, sector
 nav: false
 display_categories:
 horizontal: false
+related_publications: true
 ---
 
 This page summarizes two related papers on decoupling in Europe: one at the country-sector level {% cite Naqvi2017 %} and one at the regional level {% cite Naqvi2021a %}.
