@@ -8,4 +8,3 @@ category: stata
 redirect: https://github.com/asjadnaqvi/stata-trimap
 related_publications: false
 ---
-

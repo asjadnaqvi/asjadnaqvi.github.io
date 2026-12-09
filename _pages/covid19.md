@@ -4,7 +4,7 @@ title: COVID-19 tracker
 permalink: /covid19/
 description: A harmonized sub-national dataset tracking daily COVID-19 cases across 26 European countries.
 nav: false
-display_categories: 
+display_categories:
 horizontal: false
 ---
 

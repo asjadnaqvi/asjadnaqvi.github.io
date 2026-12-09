@@ -15,11 +15,11 @@ children:
     permalink: /shelscape/
   - title: divider
   - title: Decoupling
-    permalink: /decoupling/  
+    permalink: /decoupling/
   - title: divider
   - title: Mobility Vienna
-    permalink: /matsim/  
+    permalink: /matsim/
   - title: divider
   - title: COVID-19
-    permalink: /covid19/  		
+    permalink: /covid19/
 ---

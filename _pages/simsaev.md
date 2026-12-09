@@ -4,14 +4,14 @@ title: MATSim Vienna
 permalink: /matsim/
 description: MATSim-based analysis of shared autonomous electric vehicles, PM10 exposure, and mobility policy in Vienna.
 nav: false
-display_categories: 
+display_categories:
 horizontal: false
 related_publications: true
 ---
 
 ## Simulating the Future of Urban Mobility in Vienna
 
-This page summarizes the **SimSAEV** project, short for *Simulating the Socio-economic and Environmental Effects of Shared Autonomous Electric Vehicles*.
+This page summarizes the **SimSAEV** project, short for _Simulating the Socio-economic and Environmental Effects of Shared Autonomous Electric Vehicles_.
 
 The project uses Vienna as a case study to examine how shared, autonomous, electric vehicles could affect travel behavior, emissions, and exposure to traffic-related pollution. It combines agent-based transport simulation with detailed spatial analysis to study both system-wide effects and distributional outcomes.
 
@@ -65,6 +65,7 @@ The model simulates a representative day in Vienna. It tracks:
 - how much PM10 they are exposed to.
 
 The model estimates hourly PM10 concentration surfaces for the city using a spatial dispersion approach. These concentration levels are then linked back to agents' activity locations and travel behavior. Exposure is calculated for time spent at home, work, education, other locations, and while traveling by walking, cycling, car, public transport, or SAEV.
+
 ## Main Findings on PM10 Exposure
 
 The results show that PM10 concentrations peak during the morning and evening travel periods. Major roads and the inner-city road network are important exposure hotspots.

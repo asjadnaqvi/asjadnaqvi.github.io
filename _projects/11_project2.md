@@ -8,4 +8,3 @@ category: stata
 redirect: https://github.com/asjadnaqvi/stata-ridgeline
 related_publications: false
 ---
-

@@ -8,4 +8,3 @@ category: stata
 redirect: https://github.com/asjadnaqvi/stata-delaunay-voronoi
 related_publications: false
 ---
-

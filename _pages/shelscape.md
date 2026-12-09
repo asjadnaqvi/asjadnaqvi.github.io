@@ -14,12 +14,12 @@ Understanding how natural disasters reshape economies requires more than measuri
 
 To capture these dynamics, this research introduces **SHELScape**, a spatially explicit, multi-layer agent-based model (ABM) designed to simulate how climate- and disaster-related shocks cascade through interconnected socioeconomic systems. SHELScape brings together insights from food trade networks, disaster-driven migration, and multi-layer risk modeling, synthesizing them into a unified analytical framework.
 
-
 ## Why Agent-Based Models?
 
 Physical shocks propagate through economic systems under conditions of **high uncertainty**, **limited data**, and **severe time constraints for policy response**. Traditional equilibrium-based models struggle in this setting, as they are ill-equipped to represent transitions, thresholds, and non-linear feedbacks.
 
 Agent-based models (ABMs) are particularly well suited because they:
+
 - explicitly model decision-making under uncertainty,
 - capture non-linear interactions and tipping points,
 - allow for adaptation and learning,
@@ -34,8 +34,6 @@ Agent-based models (ABMs) are particularly well suited because they:
    Transitions, thresholds, and feedbacks can result in non-linear dynamics {% cite Naqvi2021b %}.
 </div>
 
-
-
 ## Viewing the economy through a multi-layer lens
 
 At its core, SHELScape represents the economy as a system of interconnected locations embedded in **multiple interacting network layers**:
@@ -48,7 +46,6 @@ At its core, SHELScape represents the economy as a system of interconnected loca
 
 These layers interact continuously. Production decisions affect wages and prices; household decisions affect labor availability and demand. Shocks introduced in one layer propagate through the other, often amplifying initial impacts.
 
-
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/layers.png" title="Stylized multi-layer behavioral network framework (production–trade and household–migration layers)" class="img-fluid rounded z-depth-1" %}
@@ -57,8 +54,6 @@ These layers interact continuously. Production decisions affect wages and prices
 <div class="caption">
    This conceptualization is formalized in {% cite Naqvi2021b %}, which shows how localized shocks can trigger system-wide dynamics through network interactions.
 </div>
-
-
 
 ## How agents make decisions
 
@@ -69,14 +64,11 @@ SHELScape simulates two types of agents:
 
 Decisions are **probabilistic rather than optimizing**, reflecting bounded rationality and imperfect information. Agents may choose sub-optimal options, particularly under stress, which allows the model to generate realistic transition dynamics rather than instantaneous adjustment.
 
-
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/shelscape_framework.png" title="Stylized multi-layer behavioral network framework (production–trade and household–migration layers)" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
-
-
 
 ## Thresholds and tipping dynamics
 
@@ -90,7 +82,6 @@ A central feature of SHELScape is the explicit modeling of **economic thresholds
 
 Crossing these thresholds can generate **non-linear transitions**, including cascading failures, spatial polarization, and persistent vulnerability.
 
-
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/shelscape_thresholds.png" title="Thresholds in household consumption and firm production decisions" class="img-fluid rounded z-depth-1" %}
@@ -100,12 +91,10 @@ Crossing these thresholds can generate **non-linear transitions**, including cas
 	These mechanisms play a key role in work on compound shocks and breadbasket failures {% cite Naqvi2020 %}, where correlated climate risks push systems beyond critical tipping points.
 </div>
 
-
-
-
 ## Tracking cascading impacts
 
 Because SHELScape integrates multiple layers and feedback loops, it captures how a localized shock—such as a food production loss—can simultaneously:
+
 1. raise local prices,
 2. reduce real incomes,
 3. trigger out-migration,
@@ -114,26 +103,23 @@ Because SHELScape integrates multiple layers and feedback loops, it captures how
 
 Rather than converging smoothly to a new equilibrium, the system often exhibits **cyclical adjustment paths**, with repeated waves of stress during the transition phase.
 
-
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
         {% include figure.liquid loading="eager" path="assets/img/cyclical_vulnerability.png" title="Cyclical vulnerability and post-shock transition dynamics" class="img-fluid rounded z-depth-1" %}
     </div>
 </div>
 
-
-
 ## Quantifying multi-layer vulnerability
 
 To synthesize these complex dynamics, SHELScape introduces **Vulnerability Rank (VRank)**, a multi-layer risk indicator inspired by systemic risk measures in financial networks.
 
 VRank captures:
+
 - a location's own purchasing power relative to minimum consumption needs,
 - its dependence on neighboring locations through trade and migration,
 - and the propagation of vulnerability across the network.
 
 This allows the identification of **vulnerability hotspots**, even in regions not directly hit by the initial shock.
-
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
@@ -141,21 +127,19 @@ This allows the identification of **vulnerability hotspots**, even in regions no
     </div>
 </div>
 
-
 ## Applications and empirical case studies
 
 SHELScape has evolved through multiple applied studies:
 
-- **2010 Pakistan floods**: Market search algorithms and displacement dynamics {% cite NaqviRehm2014 %} 
-- **2005 Kashmir earthquake**: GIS-integrated spatial spillovers and recovery dynamics {% cite Naqvi2017b %} 
-- **2003 droughts in India**: Copula-based climate risk structures and multi-layer cascades {% cite Naqvi2020 %} 
-- **General framework and VRank**: Cascading impacts and cyclical vulnerability {% cite Naqvi2021b %} 
-
-
+- **2010 Pakistan floods**: Market search algorithms and displacement dynamics {% cite NaqviRehm2014 %}
+- **2005 Kashmir earthquake**: GIS-integrated spatial spillovers and recovery dynamics {% cite Naqvi2017b %}
+- **2003 droughts in India**: Copula-based climate risk structures and multi-layer cascades {% cite Naqvi2020 %}
+- **General framework and VRank**: Cascading impacts and cyclical vulnerability {% cite Naqvi2021b %}
 
 ## Going beyond disaster impacts
 
 The SHELScape framework naturally extends to:
+
 - cascading value-chain risks,
 - balance-of-payments pressures,
 - balance-sheet vulnerabilities,
@@ -170,18 +154,13 @@ These extensions allow the model to connect disaster risk analysis with broader 
     </div>
 </div>
 
-
-
-
-
 ## Over a decade of development (2008–2021)
 
 SHELscape started as my dissertation project during the joint UMASS-Amherst and New School conference in 2008. At that point, ABMs were in their infancy and climate impacts on economic systems were not a major topic of research. There were also computational limitations and access to software that would allow the development of multi-agent systems with complex interactions. If one was doing Markov chain-type analysis, then MATLAB was the way to go (R was too new back then). Mathematica was there, but despite being a super powerful software, it was (or is) not the easiest program to use. My supervisor [Duncan Foley](https://www.newschool.edu/nssr/faculty/duncan-foley/) did use it extensively for his own models. So my decision was to go with [NetLogo](https://www.netlogo.org/), an open-source project from Northwestern University's [Center for Connected Learning and Computer-Based Modeling (CCL)](https://ccl.northwestern.edu/). NetLogo is based on Logo, a program that has turtles, and we can give turtles instructions to move in an intuitive way, e.g. `ask turtle 0 [fd 1]`, which would make Turtle 0 move forward one step on the screen. This visual element made NetLogo appealing and relatively easier to use but there were some challenges along the way. On a side note, similar Logo-type logic also exists in [Scratch](https://scratch.mit.edu/), an open-source software from MIT taught to kids in school these days (and also a fun language to explore).
 
 There are two challenges with developing a spatially-explicit micro-founded Agent-Based Model (ABM). First are decisions to move around a pre-defined space, and second to make behavioral decisions that, among other things, also involve moving around the canvas. Agents can "own" variables (or asset stocks) such as labor, money, food, etc. that can be initialized based on some distribution, and these can evolve depending on interactions with the (a) environment and (b) with other agents. Since SHELScape is an economic model, the behavior needs to come from economic literature on how agents make decisions. So two parallel developments took place during the development of the model: (a) learn and master NetLogo, especially on how agents move around and store decisions in a complex array of nested lists, and (b) find the relevant socioeconomic literature on how agents deal with shocks. This opened up a rabbit hole of diving deeper into the literature on decision-making under uncertainty, evidence on income and consumption smoothing, permanent income hypothesis, etc. On the programming side there was another challenge: since agents exist at specific locations that form their own micro-cosmos of economic interactions, a change of location would alter the behavior as agents get added and subtracted. But changing locations is a complex process which also implies physically moving from one location to another along links of varying lengths (or road networks) that can get destroyed. At that point, pathing routines did not exist in NetLogo. As a result, countless hours went into learning about Dijkstra and A-Star algorithms. Even though I abandoned this micro agent-level focus later (for various reasons we will discuss below), I did manage to implement the Dijkstra algorithm, which was its own reward. Later versions of NetLogo did incorporate shortest-distance routines with the addition of the network (nw) extension, but I had already built a flexible path-finding function that could minimize travel time based on distances (link lengths) or hops (fewest node changes), and could be combined with different probability weights (income, distance, community at destination, etc.) for running different scenarios.
 
-The first version of the model (v1.0 2008-2012) led to my first publication in 2014 in the Journal of Economic Interaction and Coordination (JEIC) {% cite NaqviRehm2014 %}. The paper looked at 2010 flooding impacts in Pakistan and modeled displacement of populations and market adjustments. In 2012, during the Young Scientist Summer Program (YSSP) at IIASA, work began on the second version of SHELscape (v2.0 2012-2021), which was considerably more aggregate and policy-oriented. It was a meso-level upgrade to the first version where the unnecessary routines of micro-agent decisions, including traveling and movements along paths, were taken out. Instead, nodes (or locations) would send flows of people and goods based on distances and relative connectivity. This version also had a stronger focus on better market mechanisms, better implementation of probabilistic decision making, and ring-fencing of spatial extents to make the model computationally faster (otherwise, if all locations are being evaluated, then we would have an O(N^2) explosion). SHELScape 2.0 led to several publications: World Development in 2017, which explored the 2008 post-earthquake impacts in northern Pakistan {% cite Naqvi2017b %}; a 2020 paper on breadbasket failures in India using Copulas {% cite Naqvi2020 %}; and a 2021 paper in Nature Scientific Reports that contextualized the model framework and introduced *VRank*, a multi-layer indicator for synthesizing the complexity of different market adjustments {% cite Naqvi2021b %}.
-
+The first version of the model (v1.0 2008-2012) led to my first publication in 2014 in the Journal of Economic Interaction and Coordination (JEIC) {% cite NaqviRehm2014 %}. The paper looked at 2010 flooding impacts in Pakistan and modeled displacement of populations and market adjustments. In 2012, during the Young Scientist Summer Program (YSSP) at IIASA, work began on the second version of SHELscape (v2.0 2012-2021), which was considerably more aggregate and policy-oriented. It was a meso-level upgrade to the first version where the unnecessary routines of micro-agent decisions, including traveling and movements along paths, were taken out. Instead, nodes (or locations) would send flows of people and goods based on distances and relative connectivity. This version also had a stronger focus on better market mechanisms, better implementation of probabilistic decision making, and ring-fencing of spatial extents to make the model computationally faster (otherwise, if all locations are being evaluated, then we would have an O(N^2) explosion). SHELScape 2.0 led to several publications: World Development in 2017, which explored the 2008 post-earthquake impacts in northern Pakistan {% cite Naqvi2017b %}; a 2020 paper on breadbasket failures in India using Copulas {% cite Naqvi2020 %}; and a 2021 paper in Nature Scientific Reports that contextualized the model framework and introduced _VRank_, a multi-layer indicator for synthesizing the complexity of different market adjustments {% cite Naqvi2021b %}.
 
 ## Funding and support
 

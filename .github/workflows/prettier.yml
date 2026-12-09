@@ -34,14 +34,12 @@ jobs:
           if [ -s diff.txt ]; then
             diff2html -i file -s side -F diff.html -- diff.txt
           else
-            cat <<'EOF' > diff.html
-            <html><body><p>No formatting diff generated.</p></body></html>
-            EOF
+            printf '%s\n' '<html><body><p>No formatting diff generated.</p></body></html>' > diff.html
           fi
       - name: Upload html diff ⬆️
         id: artifact-upload
         if: ${{ failure() && steps.prettier.conclusion == 'failure' }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: HTML Diff
           path: diff.html

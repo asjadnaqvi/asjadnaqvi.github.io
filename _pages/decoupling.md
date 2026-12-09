@@ -4,7 +4,7 @@ title: Decoupling
 permalink: /decoupling/
 description: Evidence on emissions-output decoupling across EU countries, sectors, and regions.
 nav: false
-display_categories: 
+display_categories:
 horizontal: false
 ---
 
